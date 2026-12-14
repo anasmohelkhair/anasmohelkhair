@@ -17,12 +17,13 @@ I'm a medical doctor with a strong interest in human anatomy, medical education,
 
 ### Areas of Interest
 
-- Clinical and Radiological Anatomy
-- Neuroanatomy
-- Medical Education and Assessment
-- Artificial Intelligence in Healthcare and Education
-- AI Agents and Workflow Automation
-- Software Development and Digital Products
+- 🧠 Human Anatomy and Neuroanatomy
+- 🩻 Radiological Anatomy and Medical Imaging
+- 🎓 Medical Education and Curriculum Development
+- 🤖 Artificial Intelligence and AI Agents
+- ⚙️ AI Automation and Workflow Optimization
+- 💻 Full-Stack Development and Professional Vibe Coding
+- 📚 Digital Learning and Educational Technology
 
  ### Tech Stack & Tools
 
@@ -45,6 +46,8 @@ I'm a medical doctor with a strong interest in human anatomy, medical education,
 
 ![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-412991?style=for-the-badge&logo=probot&logoColor=white)
+![AI Automation](https://img.shields.io/badge/AI_Automation-0078D4?style=for-the-badge&logo=zapier&logoColor=white)
 
 **Version Control**
 
