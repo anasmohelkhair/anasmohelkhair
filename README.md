@@ -73,7 +73,8 @@ An integrated digital ecosystem designed to support university students and grad
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anasmohelkhair&layout=compact&theme=tokyonight&hide_border=true" height="165" />
  <img src="https://streak-stats.demolab.com?user=anasmohelkhair&theme=tokyonight&hide_border=true" height="165" />
 </p>
-**Featured Project**
+
+### Featured Project
 
 **[Duf3a – Student & Graduate Digital Ecosystem](https://github.com/anasmohelkhair/dufaa)**
 
