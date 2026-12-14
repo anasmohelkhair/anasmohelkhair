@@ -1,18 +1,19 @@
 # Hi, I'm Anas Mohamed Ibrahim Mohamedelkhair 👋
 
-**Medical Doctor (MBBS) | MSc Human Clinical Anatomy | Medical Educator | AI & Technology Enthusiast**
+**Medical Doctor (MBBS) | MSc Human Clinical Anatomy | Anatomy Lecturer | Medical Educator | AI & Technology Enthusiast**
 
 I'm a medical doctor with a strong interest in human anatomy, medical education, and the intersection of healthcare and technology. I enjoy teaching, building digital solutions, and exploring how AI and automation can improve learning and professional workflows.
 
 ### About Me
 
 - 🩺 Medical Doctor (MBBS), Elrazi University.
-- 🎓 MSc Human Clinical Anatomy student, NSUS.
-- 👨‍🏫 Anatomy Lecturer and Medical Educator.
+- 🎓 MSc Human Clinical Anatomy, NUSU.
+- 👨‍🏫 Anatomy Lecturer.
+- 🧑‍🏫 Teaching Assistant in Basic and Advanced Clinical Skills and Pathology.
 - 🏛️ Director of Quality and Training Department at TA NOB College.
 - 📝 Deputy Managing Editor at TA NOB Scientific Journal.
 - 💻 Interested in Full-Stack Development, AI, and Automation.
-- 🚀 Founder and Developer of [Duf3a](https://duf3a.com).
+- 🚀 Founder and Developer of [Duf3a](https://duf3a.com/).
 
 ### Areas of Interest
 
