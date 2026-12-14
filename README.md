@@ -61,10 +61,11 @@ An integrated digital ecosystem designed to support university students and grad
 - 🌐 [Personal Website](https://anasmohamed.vercel.app)
 - 💼 [LinkedIn](https://www.linkedin.com/in/anas-mohamedelkhair)
 - 🔬 [ORCID](https://orcid.org/0009-0007-6292-9818)
-- 🚀 [Duf3a](https://duf3a.com)
-- 🎬 [Instagram](https://www.instagram.com/anasmohelkhair/)
-- 🛜 [Facebook](https://www.facebook.com/profile.php?id=61571152112817)
-- 📲 [TikTok](https://www.tiktok.com/@anaselkhair)
+- 💻 [GitHub](https://github.com/anasmohelkhair)
+- 🚀 [Duf3a Platform](https://duf3a.com)
+- 📸 [Instagram](https://www.instagram.com/anasmohelkhair/)
+- 📘 [Facebook](https://www.facebook.com/profile.php?id=61571152112817)
+- 🎵 [TikTok](https://www.tiktok.com/@anaselkhair)
 
 ### GitHub Analytics
 
