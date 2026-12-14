@@ -66,6 +66,11 @@ An integrated digital ecosystem designed to support university students and grad
 - 🛜 [facebook](https://www.facebook.com/profile.php?id=61571152112817)
 - 📲 [Tiktok](https://www.tiktok.com/@anaselkhair)
 
+### GitHub Analytics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=anasmohelkhair&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=anasmohelkhair\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=anasmohelkhair&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=anasmohelkhair\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+
+
 ---
 
 *Learning medicine deeply — and teaching it simply.*
