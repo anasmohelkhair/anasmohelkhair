@@ -73,7 +73,11 @@ An integrated digital ecosystem designed to support university students and grad
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anasmohelkhair&layout=compact&theme=tokyonight&hide_border=true" height="165" />
  <img src="https://streak-stats.demolab.com?user=anasmohelkhair&theme=tokyonight&hide_border=true" height="165" />
 </p>
+### GitHub Trophies
 
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=anasmohelkhair&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
 
 ---
 
