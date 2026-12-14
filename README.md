@@ -62,13 +62,16 @@ An integrated digital ecosystem designed to support university students and grad
 - 💼 [LinkedIn](https://www.linkedin.com/in/anas-mohamedelkhair)
 - 🔬 [ORCID](https://orcid.org/0009-0007-6292-9818)
 - 🚀 [Duf3a](https://duf3a.com)
-- 🎬 [Insta](https://www.instagram.com/anasmohelkhair/)
-- 🛜 [facebook](https://www.facebook.com/profile.php?id=61571152112817)
-- 📲 [Tiktok](https://www.tiktok.com/@anaselkhair)
+- 🎬 [Instagram](https://www.instagram.com/anasmohelkhair/)
+- 🛜 [Facebook](https://www.facebook.com/profile.php?id=61571152112817)
+- 📲 [TikTok](https://www.tiktok.com/@anaselkhair)
 
 ### GitHub Analytics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=anasmohelkhair&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=anasmohelkhair\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=anasmohelkhair&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=anasmohelkhair\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anasmohelkhair&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anasmohelkhair&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
 
 ---
